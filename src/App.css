@@ -1,0 +1,127 @@
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 3rem clamp(1.5rem, 4vw, 4rem);
+  color: #e2e8f0;
+}
+
+.page-header {
+  max-width: 720px;
+}
+
+.eyebrow {
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  margin: 0 0 0.25rem;
+  color: #a5b4fc;
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 700;
+}
+
+.lede {
+  margin: 0.5rem 0 0;
+  color: #cbd5e1;
+}
+
+.grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.panel {
+  background: linear-gradient(135deg, rgba(30, 41, 59, 0.9), rgba(15, 23, 42, 0.9));
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 18px;
+  padding: 1.5rem;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+}
+
+.panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
+}
+
+.label {
+  font-weight: 600;
+  color: #a5b4fc;
+  letter-spacing: 0.03em;
+}
+
+.clock-display,
+.stopwatch-display {
+  font-variant-numeric: tabular-nums;
+  font-size: clamp(2.5rem, 6vw, 3.6rem);
+  line-height: 1.1;
+  font-weight: 700;
+}
+
+.clock-date {
+  margin-top: 0.5rem;
+  color: #cbd5e1;
+}
+
+.stopwatch-display {
+  margin-bottom: 1rem;
+}
+
+.controls {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.controls button {
+  flex: 1;
+  min-width: 90px;
+}
+
+button {
+  border-radius: 12px;
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.04);
+  color: #e2e8f0;
+  cursor: pointer;
+  transition: transform 120ms ease, border-color 120ms ease, background 120ms ease;
+}
+
+button:hover:enabled {
+  border-color: rgba(99, 102, 241, 0.7);
+  transform: translateY(-1px);
+  background: rgba(99, 102, 241, 0.08);
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+button:focus-visible {
+  outline: 2px solid #6366f1;
+  outline-offset: 3px;
+}
+
+.ghost {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.solid {
+  background: linear-gradient(135deg, #6366f1, #7c3aed);
+  border-color: transparent;
+}
+
+.solid:hover:enabled {
+  background: linear-gradient(135deg, #7c3aed, #6366f1);
+}
